@@ -1,0 +1,3089 @@
+/* CONFIGURAÇÕES GERAIS */
+
+:root {
+    --azul-mpx: #1864ab;
+    --azul-escuro: #164d7d;
+    --verde-mpx: #208928;
+    --fundo-site: #f5f5f5;
+}
+
+body {
+    margin: 0;
+    background: var(--fundo-site);
+    font-family: Arial, sans-serif;
+    color: #222;
+}
+
+
+/* =========================
+   BARRA DE ACESSIBILIDADE  
+============================ */
+
+/* Área externa */
+
+.barra-acessibilidade {
+    background-color: #f5f5f5;
+    padding-top: 16px;
+}
+
+/* Contêiner principal */
+
+.barra-acessibilidade .barra-container {
+    width: 100%;
+    max-width: 1440px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+/* Organização dos cinco botões */
+
+.acessibilidade-itens {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    width: 100%;
+    min-height: 31px;
+}
+
+/* Estilos compartilhados */
+
+.acessibilidade-itens .botao-acessibilidade {
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    height: 31px;
+
+    padding: 8px 36px;
+
+    gap: 10px;
+
+    border: none;
+    border-radius: 4px;
+
+    background-color: #ffffff;
+    color: #212121;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 0.875rem;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+
+    text-decoration: none;
+    white-space: nowrap;
+
+    box-sizing: border-box;
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+}
+
+/* Larguras individuais */
+
+.acessibilidade-itens .botao-fonte {
+    width: 264px;
+}
+
+.acessibilidade-itens .botao-padrao {
+    width: 166px;
+}
+
+.acessibilidade-itens .botao-sobre {
+    width: 265px;
+}
+
+/* ======================================
+   BARRA DE ACESSIBILIDADE
+   EFEITOS HOVER E CLICK
+====================================== */
+
+
+/* CONFIGURAÇÕES COMPARTILHADAS */
+
+#alto-contraste,
+#fonte-dislexia {
+
+    cursor: pointer;
+
+    transition: background-color 0.2s ease;
+
+}
+
+
+/* BOTÃO 2 - ALTO CONTRASTE */
+
+#alto-contraste:hover {
+
+    background-color: #B9DFF7;
+
+}
+
+
+/* BOTÃO 4 - FONTE PARA DISLEXIA */
+
+#fonte-dislexia:active {
+
+    background-color: #C4E7C7;
+
+}
+
+
+/* Responsividade para tablet e celular */
+
+@media (max-width: 1199px) {
+
+    .acessibilidade-itens {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .acessibilidade-itens .botao-acessibilidade {
+        width: auto;
+        max-width: 100%;
+        padding: 8px 16px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .barra-acessibilidade {
+        padding: 10px 0;
+    }
+
+    .acessibilidade-itens {
+        gap: 8px;
+    }
+
+    .acessibilidade-itens .botao-acessibilidade {
+        font-size: 0.75rem;
+        padding: 8px 12px;
+    }
+
+}
+
+
+/* Efeito ao passar o mouse */
+
+.acessibilidade-itens button:hover,
+.acessibilidade-itens a:hover {
+    background-color: #e5e5e5;
+    color: #1769aa;
+}
+
+/* Responsividade */
+
+@media (max-width: 767px) {
+
+    .barra-acessibilidade {
+        padding-top: 10px;
+    }
+
+    .barra-acessibilidade .container {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .acessibilidade-itens {
+        gap: 8px;
+        min-height: 31px;
+    }
+
+    .acessibilidade-itens button,
+    .acessibilidade-itens a {
+        font-size: 0.625rem;
+        padding: 6px 8px;
+    }
+}
+
+
+/* CABEÇALHO */
+
+.cabecalho-principal {
+    background-color: #f5f5f5;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.cabecalho-principal .cabecalho-container {
+    width: 100%;
+    max-width: 1172px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    padding-left: 0;
+    padding-right: 0;
+}
+
+
+/* LOGO SVG - CABEÇALHO INSTITUCIONAL */
+
+.cabecalho-principal .logo-mpx-imagem {
+
+    display: block;
+
+    width: 166px;
+    height: 68px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+
+    filter: none;
+
+}
+
+/* BOTÕES DO CABEÇALHO */
+
+/* Contêiner dos botões */
+
+.botoes-cabecalho {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    gap: 30px;
+}
+
+/* Propriedades compartilhadas */
+
+.botao-ouvidoria,
+.botao-transparencia {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 40px;
+
+    padding: 8px;
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+
+    color: #ffffff;
+    text-decoration: none;
+
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    transition: background-color 0.2s ease;
+}
+
+/* Botão Ouvidoria */
+
+.botao-ouvidoria {
+    width: 166px;
+    background-color: #1864AB;
+}
+
+/* Botão Portal Transparência */
+
+.botao-transparencia {
+    width: 264px;
+    background-color: #208928;
+}
+
+
+/* Responsividade */
+
+@media (max-width: 991px) {
+
+    .botoes-cabecalho {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 20px;
+    }
+
+}
+
+@media (max-width: 575px) {
+
+    .botao-ouvidoria,
+    .botao-transparencia {
+        max-width: 100%;
+    }
+
+}
+
+/* MENU PRINCIPAL */
+
+/* CONTÊINER EXTERNO */
+
+.menu-externo {
+    width: calc(100% - 30px);
+    max-width: 1890px;
+    min-height: 56px;
+
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-bottom: -24px;
+
+    background-color: #ffffff;
+
+    border-radius: 8px;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+
+    position: relative;
+    z-index: 20;
+}
+
+/* MENU BOOTSTRAP */
+
+.menu-principal {
+    width: 100%;
+    min-height: 56px;
+
+    background-color: transparent;
+    border-radius: 8px;
+
+    padding-top: 0;
+    padding-bottom: 0;
+}
+
+/* CONTÊINER INTERNO */
+
+.menu-principal .menu-container {
+    max-width: 1172px;
+    width: 100%;
+}
+
+/* LISTA HORIZONTAL */
+
+.menu-lista {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    min-height: 56px;
+
+    padding: 8px 4px;
+
+    margin: 0;
+    list-style: none;
+}
+
+/* CADA ITEM */
+
+.menu-item {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+
+    min-height: 40px;
+}
+
+/* TEXTO E SETA */
+
+.menu-principal .nav-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+
+    padding: 8px;
+
+    color: #084682;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+
+    line-height: 24px;
+
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+/* Remover seta padrão do Bootstrap */
+
+.menu-principal .dropdown-toggle::after {
+    display: none;
+}
+
+/* EFEITO HOVER */
+
+.menu-principal .nav-link:hover {
+    color: #1864ab;
+}
+
+/* MENU SUSPENSO */
+
+.menu-principal .dropdown-menu {
+    background-color: #ffffff;
+
+    border: none;
+    border-radius: 8px;
+
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.10);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 991px) {
+
+    .menu-externo {
+        width: calc(100% - 20px);
+    }
+
+    .menu-principal {
+        padding: 8px 12px;
+    }
+
+    .menu-lista {
+        flex-direction: column;
+        align-items: stretch;
+
+        min-height: auto;
+        padding: 12px 0;
+    }
+
+    .menu-item {
+        width: 100%;
+    }
+
+    .menu-principal .nav-link {
+        justify-content: flex-start;
+        padding: 12px;
+    }
+
+}
+
+/* MODO ALTO CONTRASTE  */
+
+body.alto-contraste {
+    background: #000;
+    color: #fff;
+}
+
+body.alto-contraste .barra-acessibilidade,
+body.alto-contraste .cabecalho-principal,
+body.alto-contraste .menu-principal {
+    background: #000;
+}
+
+body.alto-contraste .nav-link,
+body.alto-contraste .logo-nome,
+body.alto-contraste .logo-brasil {
+    color: #ffff00;
+}
+
+body.alto-contraste .area-provisoria {
+    background: #111;
+    color: #fff;
+}
+
+/* =====================================
+   ACESSO RÁPIDO - MPX BRASIL
+===================================== */
+
+.acesso-rapido {
+    background-color: #1864AB;
+    min-height: 349px;
+    padding: 72px 0 38px;
+    font-family: 'Inter', sans-serif;
+
+    position: relative;
+    z-index: 1;
+}
+
+.acesso-container {
+    width: 100%;
+    max-width: 1170px;
+}
+
+/* TÍTULO E PESQUISA */
+
+.acesso-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+.acesso-titulo {
+    margin: 0;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 36px;
+}
+
+/* CAMPO DE PESQUISA */
+
+.acesso-pesquisa {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    width: 362px;
+    max-width: 100%;
+    height: 53px;
+
+    padding: 16px 24px;
+
+    background: #ffffff;
+    border-radius: 8px;
+}
+
+.acesso-pesquisa input {
+    width: 100%;
+    min-width: 0;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+
+    color: #090C2A;
+}
+
+.acesso-pesquisa input::placeholder {
+    color: #090C2A;
+    opacity: 1;
+}
+
+.acesso-pesquisa button {
+    border: none;
+    background: transparent;
+    padding: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+}
+
+.acesso-pesquisa button i {
+    font-size: 18px;
+    color: #1864AB;
+}
+
+/* CARROSSEL */
+
+.acesso-carrossel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 15px;
+    margin-top: 69px;
+}
+
+/* LISTA DE SERVIÇOS */
+
+.acesso-servicos {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+    width: 1146px;
+    max-width: 100%;
+}
+
+/* CARTÕES */
+
+.servico-card {
+    display: flex;
+    align-items: center;
+
+    width: 264px;
+    min-width: 0;
+    height: 56px;
+
+    padding: 8px;
+    gap: 16px;
+
+    border-radius: 8px;
+    text-decoration: none;
+
+    box-sizing: border-box;
+    flex-shrink: 0;
+
+    transition: transform 0.2s ease;
+}
+
+.servico-card:hover {
+    transform: translateY(-2px);
+}
+
+/* VARIAÇÕES DE COR */
+
+.servico-branco {
+    background: #ffffff;
+    color: #212121;
+}
+
+.servico-verde-claro {
+    background: #C4E7C7;
+    color: #1A1A1A;
+}
+
+.servico-verde-escuro {
+    background: #15751D;
+    color: #ffffff;
+}
+
+/* ÍCONES */
+
+.servico-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 40px;
+    height: 40px;
+
+    background: #28A745;
+    color: #ffffff;
+
+    border-radius: 5px;
+    flex-shrink: 0;
+}
+
+.servico-icone i {
+    font-size: 24px;
+    line-height: 1;
+}
+
+/* TEXTO */
+
+.servico-texto {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    white-space: nowrap;
+}
+
+/* SETAS */
+
+.acesso-seta {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 24px;
+    height: 40px;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+
+    color: #8CB8DE;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.acesso-seta i {
+    font-size: 28px;
+}
+
+/* INDICADORES */
+
+.acesso-indicadores {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+
+    margin-top: 35px;
+}
+
+.indicador {
+    width: 8px;
+    height: 8px;
+
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+}
+
+.indicador.ativo {
+    background: #ffffff;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 1199px) {
+
+    .acesso-servicos {
+        overflow-x: auto;
+        gap: 16px;
+        scrollbar-width: thin;
+    }
+
+    .acesso-carrossel {
+        gap: 8px;
+    }
+
+}
+
+@media (max-width: 767px) {
+
+    .acesso-rapido {
+        padding: 35px 0;
+    }
+
+    .acesso-topo {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .acesso-pesquisa {
+        width: 100%;
+    }
+
+    .acesso-carrossel {
+        margin-top: 35px;
+    }
+
+    .acesso-titulo {
+        font-size: 24px;
+    }
+
+    .servico-card {
+        width: 240px;
+    }
+
+}
+
+/* =====================================
+   SEÇÃO DE NOTÍCIAS - MPX BRASIL
+===================================== */
+
+.secao-noticias {
+    background: #F5F5F5;
+    padding: 64px 0 60px;
+    font-family: 'Inter', sans-serif;
+}
+
+.secao-noticias .container {
+    width: calc(100% - 30px);
+    max-width: 1146px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+
+/*Cabecalho*/
+
+.noticias-cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 760px;
+
+    margin: 0 auto;
+    gap: 24px;
+
+    text-align: center;
+
+}
+
+/* Grade de Noticias */
+
+.noticias-grid {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    width: 100%;
+    min-height: 525px;
+
+    gap: 30px;
+    margin: 0;
+}
+
+/* COLUNAS DO BOOTSTRAP */
+
+.noticias-grid>.col-lg-6 {
+    flex: 0 0 calc((100% - 30px) / 2);
+    width: calc((100% - 30px) / 2);
+
+    min-width: 0;
+    padding: 0;
+    margin: 0;
+}
+
+.noticias-titulo {
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.3;
+
+    letter-spacing: 0;
+    text-align: center;
+    color: #212121;
+}
+
+.noticias-subtitulo {
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+
+    letter-spacing: 0;
+    text-align: center;
+    color: #000000;
+}
+
+/* NOTÍCIA PRINCIPAL */
+
+.noticia-destaque {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 558px;
+    min-height: 525px;
+
+    padding: 12px 12px 50px;
+
+    background-color: #FFFFFF;
+    border-radius: 8px;
+
+    box-shadow: -4px 4px 32px 0 rgba(0, 0, 0, 0.07);
+
+    box-sizing: border-box;
+}
+
+
+.noticia-imagem-principal {
+    display: block;
+
+    width: 100%;
+    max-width: 534px;
+
+    height: auto;
+    aspect-ratio: 534 / 362;
+
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.noticia-conteudo {
+    display: flex;
+    flex-direction: column;
+
+    width: calc(100% - 8px);
+    max-width: 526px;
+
+    margin: 16px auto 0;
+    padding: 0;
+
+    gap: 12px;
+}
+
+/* DATA DA NOTÍCIA PRINCIPAL */
+
+.noticia-conteudo .noticia-data {
+    display: block;
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+
+    letter-spacing: 0;
+    color: #1A1A1A;
+}
+
+/* TÍTULO DA NOTÍCIA PRINCIPAL */
+
+.noticia-conteudo .noticia-titulo {
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+
+    letter-spacing: 0;
+    color: #1A1A1A;
+}
+
+/* LINK DO TÍTULO */
+
+.noticia-conteudo .noticia-titulo a {
+    color: inherit;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.noticia-conteudo .noticia-titulo a:hover {
+    color: #1864AB;
+}
+
+.noticia-conteudo time,
+.noticia-lateral-conteudo time {
+    display: block;
+    font-size: 12px;
+    color: #64748B;
+    margin-bottom: 6px;
+}
+
+.noticia-conteudo h3 {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* NOTÍCIAS LATERAIS */
+
+
+/* ======================================
+   NOTÍCIAS SECUNDÁRIAS - FRAME OUTRAS
+====================================== */
+
+.noticias-laterais {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 558px;
+
+    height: auto;
+
+    gap: 24px;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* ======================================
+   CARD DE NOTÍCIA SECUNDÁRIA
+====================================== */
+
+.noticia-secundaria {
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+
+    width: 100%;
+    min-height: 159px;
+
+    padding: 12px;
+    gap: 24px;
+
+    background-color: rgba(255, 255, 255, 0.8);
+
+    border-radius: 8px;
+
+    box-shadow: -4px 4px 32px 0 rgba(0, 0, 0, 0.07);
+
+    box-sizing: border-box;
+
+    transition:
+        background-color 0.25s ease,
+        color 0.25s ease;
+
+}
+
+/* IMAGENS DAS NOTÍCIAS SECUNDÁRIAS */
+
+.noticia-imagem-secundaria {
+
+    display: block;
+
+    width: 191px;
+    height: 135px;
+
+    flex-shrink: 0;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+}
+
+/* CONTEÚDO DAS NOTÍCIAS SECUNDÁRIAS */
+
+.noticia-secundaria-conteudo {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+    min-width: 0;
+    max-width: 319px;
+
+    gap: 8px;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* DATA DAS NOTÍCIAS SECUNDÁRIAS */
+
+.noticia-secundaria-data {
+
+    display: block;
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+
+    letter-spacing: 0;
+
+    color: #006C16;
+
+    transition: color 0.25s ease;
+
+}
+
+/* TÍTULOS DAS NOTÍCIAS SECUNDÁRIAS */
+
+.noticia-secundaria-titulo {
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+
+    letter-spacing: 0;
+
+    color: #000000;
+
+    transition: color 0.25s ease;
+
+}
+
+/* LINK DO TÍTULO */
+
+.noticia-secundaria-titulo a {
+
+    color: inherit;
+    text-decoration: none;
+
+}
+
+.noticia-secundaria-titulo a:focus-visible {
+
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+
+}
+
+/* ESTADO NORMAL */
+
+.noticia-secundaria {
+
+    background-color: rgba(255, 255, 255, 0.8);
+
+}
+
+
+/* ======================================
+   NOTÍCIAS - EFEITOS DE INTERAÇÃO
+====================================== */
+
+/* ESTADO NORMAL DOS TRÊS CARDS */
+
+.noticia-secundaria {
+    background-color: rgba(255, 255, 255, 0.8);
+
+    transition: background-color 0.25s ease;
+}
+
+
+/* NOTÍCIA 01 - SEM EFEITOS */
+
+.noticia-01 {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+
+/* NOTÍCIA 02 - EFEITO HOVER */
+
+.noticia-02:hover {
+    background-color: #C4E7C7;
+}
+
+
+/* NOTÍCIA 03 - EFEITO CLICK */
+
+.noticia-03:active {
+    background-color: #15751D;
+}
+
+
+/* DATA BRANCA DURANTE O CLICK */
+
+.noticia-03:active .noticia-secundaria-data {
+    color: #FFFFFF;
+}
+
+
+/* TÍTULO BRANCO DURANTE O CLICK */
+
+.noticia-03:active .noticia-secundaria-titulo,
+.noticia-03:active .noticia-secundaria-titulo a {
+    color: #FFFFFF;
+}
+
+
+/* CURSOR DE INTERAÇÃO */
+
+.noticia-02,
+.noticia-03 {
+    cursor: pointer;
+}
+
+/* ======================================
+   RESPONSIVIDADE - NOTÍCIAS SECUNDÁRIAS
+====================================== */
+
+/* DESKTOPS MENORES */
+
+@media (max-width: 1199px) {
+
+    .noticia-secundaria {
+        gap: 16px;
+    }
+
+    .noticia-imagem-secundaria {
+        width: 35%;
+        height: auto;
+        aspect-ratio: 191 / 135;
+    }
+
+}
+
+
+/* TABLETS */
+
+@media (max-width: 991px) {
+
+    .noticias-laterais {
+        max-width: 100%;
+        height: auto;
+        gap: 24px;
+    }
+
+    .noticia-secundaria {
+        min-height: auto;
+    }
+
+    .noticia-imagem-secundaria {
+        width: 191px;
+        height: 135px;
+    }
+
+    .noticia-secundaria-conteudo {
+        max-width: 100%;
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 575px) {
+
+    .noticias-laterais {
+        gap: 16px;
+    }
+
+    .noticia-secundaria {
+        flex-direction: column;
+        gap: 16px;
+        padding: 12px;
+    }
+
+    .noticia-imagem-secundaria {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 191 / 135;
+    }
+
+    .noticia-secundaria-conteudo {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .noticia-secundaria-titulo {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+}
+
+
+.noticia-lateral {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    flex: 1;
+    min-height: 0;
+    padding: 8px;
+
+    background: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+}
+
+.noticia-lateral img {
+    width: 160px;
+    height: 100px;
+    flex-shrink: 0;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.noticia-lateral-conteudo h3 {
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* LINKS */
+
+.secao-noticias article a {
+    color: #212121;
+    text-decoration: none;
+}
+
+.secao-noticias article a:hover {
+    color: #1864AB;
+}
+
+
+/* RODAPÉ DA SEÇÃO NOTÍCIAS */
+
+.noticias-rodape {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+}
+
+
+/* BOTÃO VER MAIS NOTÍCIAS*/
+
+.btn-mais-noticias {
+
+    /* Estrutura e alinhamento */
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    /* Dimensões */
+
+    width: 166px;
+    height: 40px;
+    padding: 8px;
+    gap: 8px;
+
+    /* Aparência */
+
+    background-color: #1864AB;
+    border: none;
+    border-radius: 8px;
+
+    /* Tipografia */
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: 0;
+    color: #FFFFFF;
+    text-align: center;
+    text-decoration: none;
+
+    /* Comportamento */
+
+    cursor: pointer;
+    transition: background-color 0.25s ease;
+
+}
+
+.btn-mais-noticias:hover {
+    background: #084682;
+    color: #FFFFFF;
+}
+
+
+/*
+   RESPONSIVIDADE - NOTÍCIAS*/
+
+/* TABLETS E CELULARES */
+
+@media (max-width: 991px) {
+
+    .noticias-grid {
+        flex-direction: column;
+        flex-wrap: wrap;
+        min-height: auto;
+        gap: 24px;
+    }
+
+    .noticias-grid>.col-lg-6 {
+        flex: 0 0 auto;
+        width: 100%;
+    }
+
+    .noticia-destaque {
+        max-width: 100%;
+        min-height: auto;
+        padding-bottom: 24px;
+    }
+
+    .noticia-imagem-principal {
+        max-width: 100%;
+    }
+
+    .noticia-conteudo {
+        max-width: 100%;
+    }
+
+    .noticias-laterais {
+        height: auto;
+        margin-top: 0;
+    }
+
+}
+
+/* CELULARES MENORES */
+
+@media (max-width: 575px) {
+
+    .noticia-conteudo .noticia-titulo {
+        font-size: 18px;
+        line-height: 24px;
+    }
+
+    .noticia-conteudo .noticia-data {
+        font-size: 12px;
+        line-height: 18px;
+    }
+
+}
+
+/* =====================================
+   SEÇÃO GALERIA DE FOTOS - MPX BRASIL
+===================================== */
+
+.secao-galeria {
+
+    background-color: #F5F5F5;
+
+    padding: 21px 0 60px;
+
+    font-family: 'Inter', sans-serif;
+
+}
+
+/* CONTAINER PRINCIPAL */
+
+.secao-galeria .container {
+
+    display: flex;
+    flex-direction: column;
+
+    width: calc(100% - 30px);
+    max-width: 1146px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    gap: 56px;
+
+}
+
+/* =====================================
+   CABEÇALHO DA GALERIA - VINHETA
+===================================== */
+
+.galeria-cabecalho {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 872px;
+
+    margin: 0 auto;
+
+    gap: 16px;
+
+    text-align: center;
+
+}
+
+/* TÍTULO PRINCIPAL */
+
+.galeria-titulo {
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 52px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    color: #212121;
+
+}
+
+/* SUBTÍTULO */
+
+.galeria-subtitulo {
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+
+    letter-spacing: 0;
+
+    text-align: center;
+
+    color: #000000;
+
+}
+
+/* =====================================
+   GRADE DE GALERIAS - FRAME CONTEÚDO
+===================================== */
+
+.galeria-grid {
+
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: stretch;
+
+    width: 100%;
+
+    gap: 30px;
+
+    margin: 0;
+
+}
+
+/* COLUNAS DO BOOTSTRAP */
+
+.galeria-grid>.col-lg-6 {
+
+    flex: 0 0 calc((100% - 30px) / 2);
+
+    width: calc((100% - 30px) / 2);
+
+    min-width: 0;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* =====================================
+   CARTÕES DA GALERIA
+===================================== */
+
+.galeria-card {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 558px;
+
+    min-height: 423px;
+    height: 100%;
+
+    padding: 12px;
+
+    gap: 8px;
+
+    background-color: #FFFFFF;
+
+    border-radius: 8px;
+
+    box-shadow: -4px 4px 32px 0 rgba(0, 0, 0, 0.07);
+
+    box-sizing: border-box;
+
+}
+
+/* IMAGENS DAS GALERIAS */
+
+.galeria-imagem {
+
+    display: block;
+
+    width: 100%;
+    max-width: 534px;
+
+    height: auto;
+
+    aspect-ratio: 534 / 314;
+
+    object-fit: cover;
+
+    border-radius: 8px;
+
+}
+
+/* =====================================
+   CONTEÚDO DOS CARTÕES - FRAME TEXT
+===================================== */
+
+.galeria-conteudo {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    max-width: 534px;
+
+    margin: 0;
+    padding: 0;
+
+    gap: 8px;
+
+}
+
+/* DATA DA GALERIA */
+
+.galeria-data {
+
+    display: block;
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+
+    letter-spacing: 0;
+
+    color: #757575;
+
+}
+
+/* TÍTULO DOS CARTÕES */
+
+.galeria-card-titulo {
+
+    width: 100%;
+
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+
+    letter-spacing: 0;
+
+    color: #212121;
+
+}
+
+/* LINK DO TÍTULO */
+
+.galeria-card-titulo a {
+
+    color: inherit;
+
+    text-decoration: none;
+
+}
+
+.galeria-card-titulo a:focus-visible {
+
+    outline: 2px solid #1864AB;
+
+    outline-offset: 4px;
+
+}
+
+/* ======================================
+   GALERIA 02 - EFEITOS DE INTERAÇÃO
+====================================== */
+
+
+/* ESTADO NORMAL */
+
+.galeria-02 {
+
+    background-color: #FFFFFF;
+
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+
+}
+
+
+/* TRANSIÇÃO DOS TEXTOS */
+
+.galeria-02 .galeria-data,
+.galeria-02 .galeria-card-titulo,
+.galeria-02 .galeria-card-titulo a {
+
+    transition: color 0.25s ease;
+
+}
+
+
+/* GALERIA 02 - EFEITO HOVER */
+
+.galeria-02:hover {
+
+    background-color: #C4E7C7;
+
+}
+
+
+/* COR DA DATA DURANTE O HOVER */
+
+.galeria-02:hover .galeria-data {
+
+    color: #006C16;
+
+}
+
+
+/* COR DO TÍTULO DURANTE O HOVER */
+
+.galeria-02:hover .galeria-card-titulo,
+.galeria-02:hover .galeria-card-titulo a {
+
+    color: #212121;
+
+}
+
+
+/* GALERIA 02 - EFEITO CLICK */
+
+.galeria-02:active {
+
+    background-color: #15751D;
+
+}
+
+
+/* DATA BRANCA DURANTE O CLICK */
+
+.galeria-02:active .galeria-data {
+
+    color: #FFFFFF;
+
+}
+
+
+/* TÍTULO BRANCO DURANTE O CLICK */
+
+.galeria-02:active .galeria-card-titulo,
+.galeria-02:active .galeria-card-titulo a {
+
+    color: #FFFFFF;
+
+}
+
+/* =====================================
+   RODAPÉ DA GALERIA
+===================================== */
+
+.galeria-rodape {
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+
+    margin: 0;
+
+}
+
+/* BOTÃO VER MAIS GALERIAS */
+
+.btn-mais-galerias {
+
+    display: inline-flex;
+
+    justify-content: center;
+    align-items: center;
+
+    box-sizing: border-box;
+
+    width: 166px;
+    height: 40px;
+
+    padding: 8px;
+
+    gap: 8px;
+
+    background-color: #1864AB;
+
+    border: none;
+    border-radius: 8px;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+
+    letter-spacing: 0;
+
+    color: #FFFFFF;
+
+    text-align: center;
+    text-decoration: none;
+
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+
+}
+
+.btn-mais-galerias:hover {
+
+    background-color: #084682;
+
+    color: #FFFFFF;
+
+}
+
+.btn-mais-galerias:focus-visible {
+
+    outline: 2px solid #084682;
+
+    outline-offset: 4px;
+
+}
+
+/* =====================================
+   RESPONSIVIDADE - GALERIA DE FOTOS
+===================================== */
+
+/* TABLETS E CELULARES */
+
+@media (max-width: 991px) {
+
+    .secao-galeria .container {
+
+        gap: 40px;
+
+    }
+
+    .galeria-grid {
+
+        flex-direction: column;
+        flex-wrap: wrap;
+
+        gap: 24px;
+
+    }
+
+    .galeria-grid>.col-lg-6 {
+
+        flex: 0 0 auto;
+
+        width: 100%;
+
+    }
+
+    .galeria-card {
+
+        max-width: 100%;
+
+        min-height: auto;
+        height: auto;
+
+    }
+
+    .galeria-imagem {
+
+        max-width: 100%;
+
+    }
+
+    .galeria-conteudo {
+
+        max-width: 100%;
+
+    }
+
+}
+
+/* CELULARES MENORES */
+
+@media (max-width: 575px) {
+
+    .secao-galeria {
+
+        padding: 24px 0 40px;
+
+    }
+
+    .secao-galeria .container {
+
+        gap: 32px;
+
+    }
+
+    .galeria-cabecalho {
+
+        gap: 12px;
+
+    }
+
+    .galeria-titulo {
+
+        font-size: 28px;
+        line-height: 36px;
+
+    }
+
+    .galeria-subtitulo {
+
+        font-size: 16px;
+        line-height: 24px;
+
+    }
+
+    .galeria-card-titulo {
+
+        font-size: 18px;
+        line-height: 24px;
+
+    }
+
+    .galeria-data {
+
+        font-size: 12px;
+        line-height: 18px;
+
+    }
+
+}
+
+/* =====================================
+   SEÇÃO LINKS ÚTEIS - MPX BRASIL
+===================================== */
+
+.secao-links-uteis {
+
+    background-color: #F5F5F5;
+
+    padding: 89px 0;
+
+    font-family: 'Inter', sans-serif;
+
+}
+
+
+/* FRAME PRINCIPAL */
+
+.secao-links-uteis .links-uteis-container {
+
+    width: calc(100% - 30px);
+    max-width: 1146px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 64px;
+
+    box-sizing: border-box;
+
+}
+
+/* =====================================
+   CABEÇALHO - VINHETA
+===================================== */
+
+.links-uteis-cabecalho {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    width: 100%;
+    max-width: 447px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    gap: 16px;
+
+    text-align: center;
+
+}
+
+/* TÍTULO LINKS ÚTEIS */
+
+.links-uteis-titulo {
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 52px;
+
+    letter-spacing: 0;
+
+    color: #212121;
+
+    text-align: center;
+
+}
+
+/* SUBTÍTULO LINKS ÚTEIS */
+
+.links-uteis-subtitulo {
+
+    width: 100%;
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+
+    letter-spacing: 0;
+
+    color: #1A1A1A;
+
+    text-align: center;
+
+}
+
+/* =====================================
+   FRAME CONTEÚDO
+===================================== */
+
+.links-uteis-conteudo {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    gap: 24px;
+
+}
+
+/* =====================================
+   LINHAS DE CARTÕES
+===================================== */
+
+.links-uteis-linha {
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* ROW 1 - PRIMEIRA LINHA */
+
+.links-uteis-linha-01 {
+
+    width: 100%;
+    max-width: 1146px;
+
+}
+
+/* ROW 2 - SEGUNDA LINHA */
+
+.links-uteis-linha-02 {
+
+    width: 100%;
+    max-width: 558px;
+
+}
+
+/* =====================================
+   CARTÕES LINKS ÚTEIS
+===================================== */
+
+.link-util-card {
+
+    /* Estrutura */
+
+    display: flex;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+
+    /* Dimensões */
+
+    width: 264px;
+    height: 166px;
+
+    flex: 0 1 264px;
+    min-width: 0;
+
+    padding: 8px;
+    gap: 8px;
+
+    box-sizing: border-box;
+
+    /* Aparência */
+
+    background-color: #FFFFFF;
+
+    border-radius: 8px;
+
+    box-shadow: -4px 4px 32px 0 rgba(0, 0, 0, 0.07);
+
+    /* Comportamento */
+
+    text-decoration: none;
+    cursor: pointer;
+
+}
+
+/* CARD 02 - SOMBRA ESPECÍFICA */
+
+.link-util-02 {
+
+    box-shadow: -4px 7px 24px 0 rgba(0, 0, 0, 0.20);
+
+}
+
+
+/* CARD 03 - SEM SOMBRA */
+
+.link-util-03 {
+
+    box-shadow: none;
+
+}
+
+/* =====================================
+   IMAGENS DOS LINKS ÚTEIS
+===================================== */
+
+.link-util-imagem {
+
+    display: block;
+
+    width: 140px;
+    height: 150px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+
+    flex-shrink: 0;
+
+}
+
+/* =====================================
+   RESPONSIVIDADE - LINKS ÚTEIS
+===================================== */
+
+
+/* TABLETS E TELAS MENORES */
+
+@media (max-width: 991px) {
+
+    .secao-links-uteis {
+
+        padding: 64px 0;
+
+    }
+
+    .secao-links-uteis .links-uteis-container {
+
+        gap: 40px;
+
+    }
+
+    .links-uteis-linha {
+
+        flex-wrap: wrap;
+
+        gap: 24px;
+
+    }
+
+    .links-uteis-linha-01,
+    .links-uteis-linha-02 {
+
+        max-width: 552px;
+
+    }
+
+    .link-util-card {
+
+        flex: 0 1 calc((100% - 24px) / 2);
+
+        max-width: 264px;
+
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 575px) {
+
+    .secao-links-uteis {
+
+        padding: 48px 0;
+
+    }
+
+    .secao-links-uteis .links-uteis-container {
+
+        gap: 32px;
+
+    }
+
+    .links-uteis-titulo {
+
+        font-size: 32px;
+        line-height: 42px;
+
+    }
+
+    .links-uteis-subtitulo {
+
+        font-size: 18px;
+        line-height: 26px;
+
+    }
+
+    .links-uteis-conteudo {
+
+        gap: 16px;
+
+    }
+
+    .links-uteis-linha {
+
+        flex-direction: column;
+
+        gap: 16px;
+
+    }
+
+    .link-util-card {
+
+        flex: 0 0 auto;
+
+        width: 100%;
+        max-width: 264px;
+
+        height: 166px;
+
+    }
+
+}
+
+/* ======================================
+   FAIXA INSTITUCIONAL - GROUP 38
+====================================== */
+
+.faixa-institucional {
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    min-height: 218px;
+
+    padding: 59px 0;
+
+    margin-bottom: 4px;
+
+    font-family: 'Inter', sans-serif;
+
+    background-color: #0E5699;
+
+    background-image:
+        linear-gradient(rgba(14, 86, 153, 0.85),
+            rgba(14, 86, 153, 0.85)),
+        url('../images/institucional/bg-institucional.jpg');
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+
+    color: #FFFFFF;
+
+    box-sizing: border-box;
+
+}
+
+/* LOGO MPX BRASIL - ESTILO WHITE */
+
+.logo-institucional-white {
+
+    display: block;
+
+    width: 168px;
+    height: 68px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+
+    /* TRANSFORMAR LOGO EM BRANCO */
+
+    filter: brightness(0) invert(1);
+
+}
+
+/* FRAME 616 - CONTAINER INSTITUCIONAL */
+
+.faixa-institucional .institucional-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    align-items: center;
+
+    width: calc(100% - 30px);
+    max-width: 1146px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    gap: 30px;
+
+}
+
+/* FRAME 128 - ENDEREÇO */
+
+.institucional-endereco {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    gap: 8px;
+
+    text-align: right;
+
+}
+
+/* FRAME 115 - CAIXA DA LOGO */
+
+.institucional-logo {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 100%;
+    min-height: 100px;
+
+    padding: 16px 15px;
+
+    gap: 8px;
+
+    background-color: rgba(0, 0, 0, 0.20);
+
+    border-radius: 8px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* LOGO MPX - WHITE */
+
+.institucional-logo-imagem {
+
+    display: block;
+
+    width: 168px;
+    height: 68px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+
+
+
+}
+
+/* FRAME 130 - CONTATO */
+
+.institucional-contato {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    gap: 8px;
+
+    text-align: left;
+
+}
+
+/* TÍTULOS - ENDEREÇO E CONTATO */
+
+.institucional-titulo {
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+
+    letter-spacing: 0;
+
+    color: #FFFFFF;
+
+}
+
+/* TEXTOS - ENDEREÇO E CONTATO */
+
+.institucional-texto {
+
+    display: block;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    font-style: normal;
+    line-height: 24px;
+
+    letter-spacing: 0;
+
+    color: #FFFFFF;
+
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+
+}
+
+
+/* LINK DE CONTATO */
+
+.institucional-contato a:hover {
+
+    color: #FFFFFF;
+    text-decoration: underline;
+
+}
+
+
+.institucional-contato a:focus-visible {
+
+    outline: 2px solid #FFFFFF;
+    outline-offset: 4px;
+
+}
+
+/* ======================================
+   RESPONSIVIDADE - FAIXA INSTITUCIONAL
+====================================== */
+
+/* TABLETS */
+
+@media (max-width: 991px) {
+
+    .faixa-institucional {
+
+        padding: 40px 0;
+
+    }
+
+    .faixa-institucional .institucional-container {
+
+        gap: 20px;
+
+    }
+
+    .institucional-texto {
+
+        font-size: 14px;
+        line-height: 21px;
+
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 767px) {
+
+    .faixa-institucional {
+
+        padding: 32px 0;
+
+    }
+
+    .faixa-institucional .institucional-container {
+
+        grid-template-columns: minmax(0, 1fr);
+
+        gap: 24px;
+
+    }
+
+    .institucional-endereco,
+    .institucional-contato {
+
+        text-align: center;
+
+    }
+
+    .institucional-logo {
+
+        width: 100%;
+        max-width: 362px;
+
+        margin: 0 auto;
+
+    }
+
+    .institucional-texto {
+
+        font-size: 16px;
+        line-height: 24px;
+
+    }
+
+}
+
+/* ======================================
+   RODAPÉ INSTITUCIONAL - MPX BRASIL
+====================================== */
+
+.rodape-institucional {
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+}
+
+/* FRAME 614 */
+
+.rodape-principal {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+
+    padding: 32px 0;
+
+    background-color: #0E5699;
+    color: #FCFCFC;
+
+    box-sizing: border-box;
+}
+
+/* RODAPÉ FINAL - COMPONENTE END */
+
+/* ÁREA EXTERNA */
+
+.rodape-end {
+
+    width: 100%;
+
+    background-color: #F5F5F5;
+
+}
+
+
+/* CONTAINER PRINCIPAL */
+
+.rodape-end-container {
+
+    display: flex;
+
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    width: calc(100% - 30px);
+
+    max-width: 1146px;
+
+    min-height: 85px;
+
+    margin: 0 auto;
+
+    padding: 16px 0;
+
+    gap: 24px;
+
+    box-sizing: border-box;
+
+}
+
+
+/* TEXTO DE DIREITOS RESERVADOS */
+
+.rodape-end-texto {
+
+    margin: 0;
+
+    font-family: 'Inter', sans-serif;
+
+    font-size: 1rem;
+
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    letter-spacing: 0;
+
+    color: #212121;
+
+}
+
+
+/* LINK DA LOGO */
+
+.rodape-end-marca {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    flex-shrink: 0;
+
+    text-decoration: none;
+
+}
+
+
+/* LOGO MPX BRASIL */
+
+.rodape-end-logo {
+
+    display: block;
+
+    width: 130px;
+
+    height: 52.88px;
+
+    max-width: 100%;
+
+    object-fit: contain;
+
+}
+
+/* RESPONSIVIDADE - RODAPÉ END */
+
+/* TABLETS */
+
+@media (max-width: 767px) {
+
+    .rodape-end-container {
+
+        gap: 20px;
+
+    }
+
+    .rodape-end-texto {
+
+        font-size: 0.875rem;
+
+    }
+
+}
+
+
+/* CELULARES */
+
+@media (max-width: 575px) {
+
+    .rodape-end-container {
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        align-items: center;
+
+        gap: 16px;
+
+        padding: 20px 0;
+
+    }
+
+    .rodape-end-texto {
+
+        text-align: center;
+
+    }
+
+    .rodape-end-logo {
+
+        width: 130px;
+
+        height: auto;
+
+    }
+
+}
+
+/* FRAME 613 - CONTAINER DO RODAPÉ */
+
+.rodape-principal .rodape-container {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    align-items: start;
+
+    width: calc(100% - 30px);
+    max-width: 1146px;
+
+    margin: 0 auto;
+    padding: 0;
+
+    gap: 30px;
+
+}
+
+/* COLUNAS DO RODAPÉ */
+
+.rodape-coluna {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: 0;
+
+    gap: 32px;
+
+}
+
+/* GRUPOS DE NAVEGAÇÃO */
+
+.rodape-grupo {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 16px;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* TÍTULOS DOS GRUPOS */
+
+.rodape-titulo {
+
+    margin: 0;
+    padding: 0;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+
+    letter-spacing: 0;
+
+    color: #FCFCFC;
+
+}
+
+/* LISTAS DE NAVEGAÇÃO */
+
+.rodape-menu {
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+
+    gap: 8px;
+
+    list-style: none;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+.rodape-menu li {
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+/* LINKS DO RODAPÉ */
+
+.rodape-menu a {
+
+    display: block;
+
+    width: 100%;
+
+    font-family: 'Inter', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+
+    letter-spacing: 0;
+
+    color: #FCFCFC;
+    text-decoration: none;
+
+    transition: color 0.25s ease;
+
+}
+
+/* RODAPÉ - GRUPO FALE CONOSCO */
+
+.rodape-fale-conosco .rodape-menu a {
+
+    font-size: 16px;
+    line-height: 24px;
+
+}
+
+/* LINKS COM RECUO ESQUERDO */
+
+.rodape-menu .rodape-link-recuado {
+
+    padding-left: 8px;
+
+    box-sizing: border-box;
+
+}
+
+/* EQUIPE DO GOVERNO */
+
+.rodape-menu .link-equipe-governo {
+
+    color: #1C7ED6;
+
+}
+
+/* ======================================
+   RESPONSIVIDADE - RODAPÉ
+====================================== */
+
+/* TABLETS */
+
+@media (max-width: 991px) {
+
+    .rodape-principal .rodape-container {
+
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 32px 30px;
+
+    }
+
+}
+
+/* CELULARES */
+
+@media (max-width: 575px) {
+
+    .rodape-principal .rodape-container {
+
+        grid-template-columns: 1fr;
+
+        gap: 32px;
+
+    }
+
+    .rodape-principal {
+
+        padding: 32px 0;
+
+    }
+
+}
+
+/* ======================================
+   ACESSIBILIDADE GLOBAL
+   MODO ALTO CONTRASTE
+====================================== */
+
+/* FUNDO PRINCIPAL DA PÁGINA */
+
+body.alto-contraste {
+    background-color: #000000 !important;
+    color: #FFFFFF !important;
+}
+
+
+/* FUNDOS DOS ELEMENTOS DA PÁGINA */
+
+body.alto-contraste header,
+body.alto-contraste main,
+body.alto-contraste section,
+body.alto-contraste footer,
+body.alto-contraste nav,
+body.alto-contraste article,
+body.alto-contraste aside,
+body.alto-contraste div {
+
+    background-color: #000000 !important;
+    background-image: none !important;
+
+    color: #FFFFFF !important;
+
+    box-shadow: none !important;
+
+}
+
+
+/* TEXTOS E TÍTULOS */
+
+body.alto-contraste h1,
+body.alto-contraste h2,
+body.alto-contraste h3,
+body.alto-contraste h4,
+body.alto-contraste h5,
+body.alto-contraste h6,
+body.alto-contraste p,
+body.alto-contraste span,
+body.alto-contraste li,
+body.alto-contraste time,
+body.alto-contraste label,
+body.alto-contraste strong,
+body.alto-contraste small {
+
+    color: #FFFFFF !important;
+
+}
+
+
+/* LINKS */
+
+body.alto-contraste a {
+
+    color: #FFFF00 !important;
+
+    text-decoration: underline;
+
+}
+
+
+/* BOTÕES E CAMPOS DE FORMULÁRIO */
+
+body.alto-contraste button,
+body.alto-contraste input,
+body.alto-contraste select,
+body.alto-contraste textarea,
+body.alto-contraste .btn,
+body.alto-contraste .botao-acessibilidade {
+
+    background-color: #000000 !important;
+
+    color: #FFFF00 !important;
+
+    border: 1px solid #FFFF00 !important;
+
+}
+
+
+/* EFEITOS HOVER */
+
+body.alto-contraste a:hover,
+body.alto-contraste button:hover,
+body.alto-contraste .btn:hover {
+
+    background-color: #FFFF00 !important;
+
+    color: #000000 !important;
+
+}
+
+
+/* TEXTOS INTERNOS DOS LINKS E BOTÕES */
+
+body.alto-contraste a:hover span,
+body.alto-contraste button:hover span {
+
+    color: #000000 !important;
+
+}
+
+
+/* FOCO PARA NAVEGAÇÃO PELO TECLADO */
+
+body.alto-contraste :focus-visible {
+
+    outline: 3px solid #FFFF00 !important;
+
+    outline-offset: 4px;
+
+}
+
+
+/* IMAGENS E LOGOTIPOS */
+
+body.alto-contraste img {
+
+    filter: none;
+
+}
+
+
+/* BOTÃO ALTO CONTRASTE ATIVADO */
+
+body.alto-contraste #alto-contraste {
+
+    background-color: #FFFF00 !important;
+
+    color: #000000 !important;
+
+    border-color: #FFFF00 !important;
+
+}
+
+
+/* SETAS DOS CARROSSÉIS SLICK */
+
+body.alto-contraste .slick-prev::before,
+body.alto-contraste .slick-next::before {
+
+    color: #FFFF00 !important;
+
+}
+
+
+/* INDICADORES DOS CARROSSÉIS */
+
+body.alto-contraste .slick-dots li button::before {
+
+    color: #FFFF00 !important;
+
+}

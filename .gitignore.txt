@@ -1,0 +1,22 @@
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Configuracoes locais do editor
+.vscode/
+.idea/
+
+# Dependencias locais
+node_modules/
+
+# Arquivos temporarios
+*.tmp
+*.log
+*.bak
+
+# Variaveis de ambiente
+.env
+.env.*
+!.env.example

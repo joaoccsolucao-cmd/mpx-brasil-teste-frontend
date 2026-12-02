@@ -1,0 +1,1309 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MPX Brasil - Processo Seletivo</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <!-- Biblioteca Remix Icon -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+
+
+    <!-- Nosso CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <!-- BARRA DE ACESSIBILIDADE -->
+    <div class="barra-acessibilidade">
+
+        <div class="container barra-container">
+
+            <div class="acessibilidade-itens">
+
+                <!-- BOTÃO 1 -->
+                <button type="button" id="aumentar-fonte" class="botao-acessibilidade botao-fonte"
+                    aria-label="Aumentar fonte">
+
+                    Aumentar fonte
+
+                </button>
+
+                <!-- BOTÃO 2 -->
+                <button type="button" id="alto-contraste" class="botao-acessibilidade botao-padrao"
+                    aria-pressed="false">
+                    Alto Contraste
+
+                </button>
+
+                <!-- BOTÃO 3 -->
+                <a href="#conteudo" class="botao-acessibilidade botao-padrao">
+
+                    Mapa do Site
+
+                </a>
+
+                <!-- BOTÃO 4 -->
+                <button type="button" id="fonte-dislexia" class="botao-acessibilidade botao-padrao">
+
+                    Fonte para dislexia
+
+                </button>
+
+                <!-- BOTÃO 5 -->
+                <a href="#conteudo" class="botao-acessibilidade botao-sobre">
+
+                    Sobre a Acessibilidade
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- CABEÇALHO INSTITUCIONAL -->
+    <header class="cabecalho-principal">
+
+        <div class="container cabecalho-container">
+
+            <div class="row align-items-center">
+
+                <!-- LOGOTIPO -->
+                <div class="col-md-5">
+
+                    <a href="index.html" class="logo-mpx" aria-label="MPX Brasil - Início">
+
+                        <img src="images/logo-mpx.svg" alt="MPX Brasil" class="logo-mpx-imagem">
+
+                    </a>
+
+                </div>
+
+                <!-- BOTÕES -->
+                <div class="col-md-7">
+
+                    <div class="botoes-cabecalho">
+
+                        <a href="#rodape" class="botao-ouvidoria">
+                            Ouvidoria
+                        </a>
+
+                        <a href="#links-uteis" class="botao-transparencia">
+                            Portal Transparência
+                        </a>
+
+                    </div>
+
+                </div>
+    </header>
+
+
+    <!-- MENU DE NAVEGAÇÃO -->
+
+    <div class="menu-externo">
+
+        <nav class="navbar navbar-expand-lg menu-principal" aria-label="Navegação principal">
+
+            <div class="container menu-container">
+
+                <!-- BOTÃO MOBILE -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuMpx"
+                    aria-controls="menuMpx" aria-expanded="false" aria-label="Abrir menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- FRAME 779 -->
+                <div class="collapse navbar-collapse" id="menuMpx">
+
+                    <ul class="navbar-nav menu-lista">
+
+                        <!-- PREFEITURA -->
+                        <li class="nav-item dropdown menu-item">
+
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                <span>Prefeitura</span>
+
+                                <i class="ri-arrow-down-s-line menu-seta" aria-hidden="true"></i>
+
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#conteudo">
+                                        Prefeito
+                                    </a>
+                                </li>
+                                <li>
+                                    <a class="dropdown-item" href="#rodape">
+                                        Contato
+                                    </a>
+                                </li>
+                            </ul>
+
+                        </li>
+
+                        <!-- A CIDADE -->
+                        <li class="nav-item dropdown menu-item">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                <span>A Cidade</span>
+
+                                <i class="ri-arrow-down-s-line menu-seta" aria-hidden="true"></i>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#conteudo">
+                                        História
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- SECRETARIAS -->
+                        <li class="nav-item dropdown menu-item">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                <span>Secretarias</span>
+
+                                <i class="ri-arrow-down-s-line menu-seta" aria-hidden="true"></i>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#conteudo">
+                                        Conheça as Secretarias
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- SERVIÇOS -->
+                        <li class="nav-item dropdown menu-item">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                <span>Serviços</span>
+
+                                <i class="ri-arrow-down-s-line menu-seta" aria-hidden="true"></i>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#links-uteis">
+                                        Links Úteis
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- IMPRENSA -->
+                        <li class="nav-item dropdown menu-item">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                <span>Imprensa</span>
+
+                                <i class="ri-arrow-down-s-line menu-seta" aria-hidden="true"></i>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#conteudo">
+                                        Notícias
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                        <!-- FALE CONOSCO -->
+                        <li class="nav-item dropdown menu-item">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+
+                                <span>Fale Conosco</span>
+
+                                <i class="ri-arrow-down-s-line menu-seta" aria-hidden="true"></i>
+                            </a>
+
+                            <ul class="dropdown-menu">
+                                <li>
+                                    <a class="dropdown-item" href="#rodape">
+                                        Contato
+                                    </a>
+                                </li>
+                            </ul>
+                        </li>
+
+                    </ul>
+
+                </div>
+            </div>
+        </nav>
+
+    </div>
+
+
+    <!-- ACESSO RÁPIDO -->
+    <section class="acesso-rapido" id="acesso-rapido">
+
+        <div class="container acesso-container">
+
+            <!-- TÍTULO E PESQUISA -->
+            <div class="acesso-topo">
+
+                <h1 class="acesso-titulo">
+                    Acesso Rápido
+                </h1>
+
+                <form class="acesso-pesquisa" role="search" id="form-pesquisa">
+
+                    <input type="search" id="campo-pesquisa" placeholder="O que você está procurando?"
+                        aria-label="Pesquisar serviços">
+
+                    <button type="submit" aria-label="Pesquisar">
+
+                        <i class="ri-search-line" aria-hidden="true"></i>
+
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- SERVIÇOS -->
+            <div class="acesso-carrossel">
+
+                <!-- SETA ESQUERDA -->
+                <button class="acesso-seta" type="button" id="seta-anterior" aria-label="Serviços anteriores">
+
+                    <i class="ri-arrow-left-s-line" aria-hidden="true"></i>
+
+                </button>
+
+                <!-- LISTA DE CARTÕES -->
+                <div class="acesso-servicos">
+
+                    <!-- CIDADÃO ONLINE -->
+                    <a href="#links-uteis" class="servico-card servico-branco">
+
+                        <span class="servico-icone">
+                            <i class="ri-user-smile-line" aria-hidden="true"></i>
+                        </span>
+
+                        <span class="servico-texto">
+                            Cidadão Online
+                        </span>
+
+                    </a>
+
+                    <!-- IPTU -->
+                    <a href="#links-uteis" class="servico-card servico-verde-claro">
+
+                        <span class="servico-icone">
+                            <i class="ri-home-4-line" aria-hidden="true"></i>
+                        </span>
+
+                        <span class="servico-texto">
+                            IPTU
+                        </span>
+
+                    </a>
+
+                    <!-- NOTA FISCAL -->
+                    <a href="#links-uteis" class="servico-card servico-verde-escuro">
+
+                        <span class="servico-icone">
+                            <i class="ri-file-edit-line" aria-hidden="true"></i>
+                        </span>
+
+                        <span class="servico-texto">
+                            Emissão de Nota Fiscal
+                        </span>
+
+                    </a>
+
+                    <!-- PERGUNTAS FREQUENTES -->
+                    <a href="#links-uteis" class="servico-card servico-branco">
+
+                        <span class="servico-icone">
+                            <i class="ri-question-answer-line" aria-hidden="true"></i>
+                        </span>
+
+                        <span class="servico-texto">
+                            Perguntas Frequentes
+                        </span>
+
+                    </a>
+
+                </div>
+
+                <!-- SETA DIREITA -->
+                <button class="acesso-seta" type="button" id="seta-proxima" aria-label="Próximos serviços">
+
+                    <i class="ri-arrow-right-s-line" aria-hidden="true"></i>
+
+                </button>
+
+            </div>
+
+            <!-- INDICADORES VISUAIS PROVISÓRIOS -->
+            <div class="acesso-indicadores" aria-hidden="true">
+                <span class="indicador ativo"></span>
+                <span class="indicador"></span>
+                <span class="indicador"></span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SEÇÃO DE NOTÍCIAS -->
+
+    <section class="secao-noticias" id="noticias">
+
+        <div class="container">
+
+            <!-- CABEÇALHO DA SEÇÃO -->
+            <div class="noticias-cabecalho">
+
+                <h2 class="noticias-titulo">
+                    Notícias
+                </h2>
+
+                <p class="noticias-subtitulo">
+                    Fique por dentro das últimas atualizações
+                    e ações da nossa cidade
+                </p>
+
+            </div>
+
+            <!-- GRID DE NOTÍCIAS -->
+            <div class="row noticias-grid">
+
+                <!-- NOTÍCIA PRINCIPAL -->
+                <div class="col-lg-6">
+
+                    <article class="noticia-destaque">
+
+                        <img src="images/noticias/noticia-principal.jpg"
+                            alt="nova lei obriga órgãos públicos a atenderem por WhatsApp em horário comercial"
+                            class="noticia-imagem-principal">
+
+                        <div class="noticia-conteudo">
+
+                            <time class="noticia-data" datetime="2025-01-17">
+
+                                17 de Janeiro, 2025
+
+                            </time>
+
+                            <h3 class="noticia-titulo">
+
+                                <a href="#noticias">
+
+                                    Nova lei obriga órgãos públicos
+                                    a atenderem por WhatsApp
+                                    em horário comercial
+                                </a>
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+
+                <!-- NOTÍCIAS SECUNDÁRIAS - FRAME OUTRAS -->
+
+                <div class="col-lg-6">
+
+                    <div class="noticias-laterais">
+
+                        <!-- NOTÍCIA 01 -->
+
+                        <article class="noticia-secundaria noticia-01">
+
+                            <img src="images/noticias/noticia-01.jpg"
+                                alt="Prefeitura lança plataforma interativa para ouvir sugestões da população"
+                                class="noticia-imagem-secundaria">
+
+                            <div class="noticia-secundaria-conteudo">
+
+                                <time class="noticia-secundaria-data" datetime="2025-01-17">
+
+                                    17 de Jan, 2025
+
+                                </time>
+
+                                <h3 class="noticia-secundaria-titulo">
+
+                                    <a href="#noticias">
+                                        Prefeitura lança plataforma
+                                        interativa para ouvir sugestões
+                                        da população
+                                    </a>
+
+                                </h3>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- NOTÍCIA 02 -->
+
+                        <article class="noticia-secundaria noticia-02">
+
+                            <img src="images/noticias/noticia-02.jpg"
+                                alt="Festival de música regional atrai mais de 10 mil pessoas no fim de semana"
+                                class="noticia-imagem-secundaria">
+
+                            <div class="noticia-secundaria-conteudo">
+
+                                <time class="noticia-secundaria-data" datetime="2025-01-17">
+
+                                    17 de Jan, 2025
+
+                                </time>
+
+                                <h3 class="noticia-secundaria-titulo">
+
+                                    <a href="#noticias">
+                                        Festival de música regional
+                                        atrai mais de 10 mil pessoas
+                                        no fim de semana
+                                    </a>
+
+                                </h3>
+
+                            </div>
+
+                        </article>
+
+
+                        <!-- NOTÍCIA 03 -->
+
+                        <article class="noticia-secundaria noticia-03">
+
+                            <img src="images/noticias/noticia-03.jpg"
+                                alt="Nova ciclovia conecta bairros e incentiva uso de transporte alternativo"
+                                class="noticia-imagem-secundaria">
+
+                            <div class="noticia-secundaria-conteudo">
+
+                                <time class="noticia-secundaria-data" datetime="2025-01-17">
+
+                                    17 de Jan, 2025
+
+                                </time>
+
+                                <h3 class="noticia-secundaria-titulo">
+
+                                    <a href="#noticias">
+                                        Nova ciclovia conecta bairros
+                                        e incentiva uso de transporte
+                                        alternativo
+                                    </a>
+
+                                </h3>
+
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTÃO -->
+            <div class="noticias-rodape">
+
+                <a href="#noticias" class="btn-mais-noticias">
+                    Ver mais notícias
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SEÇÃO GALERIA DE FOTOS -->
+
+    <section class="secao-galeria" id="galeria">
+
+        <div class="container">
+
+            <!-- CABEÇALHO DA GALERIA -->
+
+            <div class="galeria-cabecalho">
+
+                <h2 class="galeria-titulo">
+                    Galeria de Fotos
+                </h2>
+
+                <p class="galeria-subtitulo">
+                    Explore os momentos que fazem parte
+                    da história e do dia a dia do município
+                </p>
+
+            </div>
+
+            <!-- GRADE DE GALERIAS -->
+
+            <div class="row galeria-grid">
+
+                <!-- GALERIA 01 -->
+
+                <div class="col-lg-6">
+
+                    <article class="galeria-card">
+
+                        <img src="images/galeria/galeria-01.jpg"
+                            alt="Veja como foi o festival que movimentou a cidade no fim de semana"
+                            class="galeria-imagem">
+
+                        <div class="galeria-conteudo">
+
+                            <time class="galeria-data" datetime="2021-11-01">
+
+                                01 de novembro de 2021
+
+                            </time>
+
+                            <h3 class="galeria-card-titulo">
+
+                                <a href="#galeria">
+
+                                    Veja como foi o festival
+                                    que movimentou a cidade
+                                    no fim de semana
+
+                                </a>
+
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <!-- GALERIA 02 -->
+
+                <div class="col-lg-6">
+
+                    <article class="galeria-card galeria-02">
+
+                        <img src="images/galeria/galeria-02.jpg"
+                            alt="Colorindo a cidade: murais e grafites que viraram ponto turístico"
+                            class="galeria-imagem">
+
+                        <div class="galeria-conteudo">
+
+                            <time class="galeria-data" datetime="2021-11-01">
+
+                                01 de novembro de 2021
+
+                            </time>
+
+                            <h3 class="galeria-card-titulo">
+
+                                <a href="#galeria">
+
+                                    Colorindo a cidade:
+                                    murais e grafites que
+                                    viraram ponto turístico
+
+                                </a>
+
+                            </h3>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+            <!-- BOTÃO VER MAIS GALERIAS -->
+
+            <div class="galeria-rodape">
+
+                <a href="#galeria" class="btn-mais-galerias">
+
+                    Ver mais galerias
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- SEÇÃO LINKS ÚTEIS - MPX BRASIL -->
+
+    <section class="secao-links-uteis" id="links-uteis">
+
+        <div class="container links-uteis-container">
+
+            <!-- CABEÇALHO - VINHETA -->
+
+            <div class="links-uteis-cabecalho">
+
+                <h2 class="links-uteis-titulo">
+                    Links Úteis
+                </h2>
+
+                <p class="links-uteis-subtitulo">
+                    Conheça nossas notícias mais recentes
+                </p>
+
+            </div>
+
+
+            <!-- FRAME CONTEÚDO -->
+
+            <div class="links-uteis-conteudo">
+
+
+                <!-- ROW 1 - PRIMEIRA LINHA -->
+
+                <div class="links-uteis-linha links-uteis-linha-01">
+
+                    <!-- CARD 01 - RADAR -->
+
+                    <a href="#links-uteis" class="link-util-card link-util-01">
+
+                        <img src="images/links-uteis/radar.png" alt="Radar Transparência Pública"
+                            class="link-util-imagem">
+
+                    </a>
+
+
+                    <!-- CARD 02 - ESCOLA NET -->
+
+                    <a href="#links-uteis" class="link-util-card link-util-02">
+
+                        <img src="images/links-uteis/escola-net.png" alt="Escola NET - Omega" class="link-util-imagem">
+
+                    </a>
+
+
+                    <!-- CARD 03 - OUVIDORIA -->
+
+                    <a href="#links-uteis" class="link-util-card link-util-03">
+
+                        <img src="images/links-uteis/ouvidoria.png" alt="Ouvidoria Municipal" class="link-util-imagem">
+
+                    </a>
+
+
+                    <!-- CARD 04 - SIC -->
+
+                    <a href="#links-uteis" class="link-util-card link-util-04">
+
+                        <img src="images/links-uteis/sic.png" alt="Serviço de Informação ao Cidadão"
+                            class="link-util-imagem">
+
+                    </a>
+
+                </div>
+
+
+                <!-- ROW 2 - SEGUNDA LINHA -->
+
+                <div class="links-uteis-linha links-uteis-linha-02">
+
+                    <!-- CARD 05 - GPE -->
+
+                    <a href="#links-uteis" class="link-util-card link-util-05">
+
+                        <img src="images/links-uteis/gpe.png" alt="GPE" class="link-util-imagem">
+
+                    </a>
+
+
+                    <!-- CARD 06 - GEO CIDADÃO -->
+
+                    <a href="#links-uteis" class="link-util-card link-util-06">
+
+                        <img src="images/links-uteis/geo-cidadao.png" alt="GEO Cidadão" class="link-util-imagem">
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FAIXA INSTITUCIONAL - GROUP 38 -->
+
+    <section class="faixa-institucional" aria-label="Endereço e contato institucional">
+
+        <!-- FRAME 616 -->
+
+        <div class="container institucional-container">
+
+            <!-- FRAME 128 - ENDEREÇO -->
+
+            <div class="institucional-endereco">
+
+                <h2 class="institucional-titulo">
+                    Endereço
+                </h2>
+
+                <address class="institucional-texto">
+
+                    Av. Eiffel, 818 - Aquarela das Artes,
+                    Sinop - MT, 78555-453
+
+                </address>
+
+            </div>
+
+
+            <!-- FRAME 115 - LOGO MPX -->
+
+            <div class="institucional-logo">
+
+                <img src="images/institucional/logo-mpx-white.svg" alt="MPX Brasil" width="168" height="68"
+                    class="logo-institucional-white">
+
+
+            </div>
+
+
+            <!-- FRAME 130 - CONTATO -->
+
+            <div class="institucional-contato">
+
+                <h2 class="institucional-titulo">
+                    Contato
+                </h2>
+
+                <a href="mailto:suporte@mpxbrasil.com.br" class="institucional-texto">
+
+                    suporte@mpxbrasil.com.br
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+    <!-- RODAPÉ INSTITUCIONAL - MPX BRASIL -->
+
+    <footer class="rodape-institucional">
+
+        <!-- RODAPÉ PRINCIPAL - FRAME 614 -->
+
+        <div class="rodape-principal">
+
+            <!-- FRAME 613 -->
+
+            <nav class="container rodape-container" aria-label="Navegação do rodapé">
+
+                <!-- COLUNA 01 -->
+
+                <div class="rodape-coluna">
+
+                    <!-- GRUPO PREFEITURA -->
+
+                    <div class="rodape-grupo">
+
+                        <h3 class="rodape-titulo">
+                            Prefeitura
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">Prefeito</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Vice-prefeito</a>
+                            </li>
+
+                            <li class="rodape-link-recuado">
+                                <a href="#">Câmara Municipal</a>
+                            </li>
+
+                            <li class="rodape-link-recuado">
+                                <a href="#" class="link-equipe-governo">
+                                    Equipe do Governo
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">Galeria de Prefeitos</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Concurso Público</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Processo Seletivo</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Legislação</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Missão, Visão e Valores</a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Competências, Jurisdição e Atribuições
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Localização da Prefeitura
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- GRUPO A CIDADE -->
+
+                    <div class="rodape-grupo">
+
+                        <h3 class="rodape-titulo">
+                            A Cidade
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">História</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Hino, Bandeira e Brasão</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Dados estatísticos</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Geografia</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Economia</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Turismo</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Junta Militar</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Localização do Município</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <!--  COLUNA 02  -->
+
+                <div class="rodape-coluna">
+
+                    <!-- GRUPO SECRETARIAS -->
+
+                    <div class="rodape-grupo">
+
+                        <h3 class="rodape-titulo">
+                            Secretarias
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">Administração e Fazenda</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Administradora de Gabinete</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Assistência Social e Trabalho</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Controle Interno</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Cultura</a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Desenvolvimento e Gestão do Distrito de
+                                    Santa Clara do Monte Cristo
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">Educação</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Esporte e Lazer</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Fomento a Agropecuária</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Meio Ambiente</a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Obras Públicas, Infra-estrutura e
+                                    Serviços Públicos
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">Saúde</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Turismo</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+
+                    <!-- GRUPO FALE CONOSCO -->
+
+                    <div class="rodape-grupo rodape-fale-conosco">
+
+                        <h3 class="rodape-titulo">
+                            Fale Conosco
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">Ouvidoria | SIC</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Fale Conosco</a>
+                            </li>
+
+                            <li>
+                                <a href="#">FAQ</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Telefones Úteis</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Links Úteis</a>
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <!-- COLUNA 03 - IMPRENSA E PREVILA -->
+
+                <div class="rodape-coluna">
+
+                    <!-- GRUPO IMPRENSA -->
+
+                    <div class="rodape-grupo">
+
+                        <h3 class="rodape-titulo">
+                            Imprensa
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">
+                                    Calendário de Eventos
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#noticias">
+                                    Notícias
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Galeria de Fotos
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Galeria de Vídeos
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Galeria de Áudios
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Galeria de Obras
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Links Úteis
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div> <!-- FIM DO GRUPO IMPRENSA -->
+
+
+
+                    <!-- GRUPO PREVILA -->
+
+                    <div class="rodape-grupo">
+
+                        <h3 class="rodape-titulo">
+                            Previla
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">Leis</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Atas</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Portarias</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Decretos</a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Comitê de Investimento
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Composição do Conselho Curador -
+                                    Vigente
+                                </a>
+                            </li>
+
+                        </ul>
+
+                    </div> <!-- FIM DO GRUPO PREVILA -->
+
+
+
+                </div> <!-- FIM DA COLUNA 03 -->
+
+
+
+                <!-- COLUNA 04 - SERVIÇOS -->
+
+                <div class="rodape-coluna">
+
+                    <!-- GRUPO SERVIÇOS -->
+
+                    <div class="rodape-grupo">
+
+                        <h3 class="rodape-titulo">
+                            Serviços
+                        </h3>
+
+                        <ul class="rodape-menu">
+
+                            <li>
+                                <a href="#">Conselhos Municipais</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Junta Militar</a>
+                            </li>
+
+                            <li>
+                                <a href="#">POLITEC - Vila Bela</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Carteira de Trabalho - CTPS</a>
+                            </li>
+
+                            <li>
+                                <a href="#">CEISS Controle Eletrônico de ISS</a>
+                            </li>
+
+                            <li>
+                                <a href="#">
+                                    Declaração do ITR até dia 30 de setembro
+                                    de 2020
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#">Decretos</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Diário Oficial do TCE-MT</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Diário Oficial dos Municípios - MT</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Leis Municipais</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Licitações</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Portal Transparência</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Portarias</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Serviços DAE</a>
+                            </li>
+
+                            <li>
+                                <a href="#">Tributos</a>
+                            </li>
+
+                        </ul>
+
+                    </div> <!-- FIM DO GRUPO SERVIÇOS -->
+
+                </div> <!-- FIM DA COLUNA 04 -->
+
+
+            </nav>
+
+        </div>
+
+        <!-- RODAPÉ FINAL - COMPONENTE END -->
+
+        <div class="rodape-end">
+
+            <div class="rodape-end-container">
+
+                <!-- DIREITOS RESERVADOS -->
+
+                <p class="rodape-end-texto">
+
+                    ©2026 - Processo Seletivo - Todos os direitos reservados.
+
+                </p>
+
+                <!-- LOGO MPX BRASIL -->
+
+                <a href="index.html" class="rodape-end-marca" aria-label="MPX Brasil - Início">
+
+                    <img src="images/logo-mpx.svg" alt="MPX Brasil" class="rodape-end-logo">
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Nosso JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
